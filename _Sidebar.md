@@ -5,3 +5,4 @@
 
 ### Modules
 * [Cluster](https://github.com/fonsecag/Cluster_tools/wiki/Cluster)
+* [Classification](https://github.com/fonsecag/Cluster_tools/wiki/Classification)
