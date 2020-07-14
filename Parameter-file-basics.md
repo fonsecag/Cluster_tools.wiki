@@ -82,12 +82,27 @@ Example:
 ```python
 parameters = {
 	...
-	'first_thing':{
+	'first_category':{
 		'first_number': 10
 	},
 
-	'second_thing':{
+	'second_category':{
 		'second_number':10
+	},
+	...
+```
+
+We wish to set 'second_number' in the 'second_category' to the same parameter as 'first_number' in the 'first_category'. Naturally, it is doable to change the parameter in both locations everytime. For some cases, this could be cumbersome. Instead, we can use the `para:` notation:
+
+```python
+parameters = {
+	...
+	'first_category':{
+		'first_number': 10
+	},
+
+	'second_category':{
+		'second_number':'para:first_category,first_number'
 	},
 	...
 ```
