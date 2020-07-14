@@ -2,7 +2,7 @@ The xyz module writes .xyz files (for visualisation) corresponding every cluster
 
 * `cluster_xyz` 
 
-This folder contains labelled and ordered .xyz files, each corresponding to one cluster. The indexing and ordering is the same as that given in the cluster_indices.npy file (see [basics wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Basics))
+This folder contains labelled and ordered .xyz files, each corresponding to one cluster. The indexing and ordering is the same as that given in the cluster_indices.npy file (see [storage wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Storage))
 
 Usage: ```python run.py cluster [-h] -d <dataset_file> [-p <para_file>] [-c <cluster_file>]```
 
