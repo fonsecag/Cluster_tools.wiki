@@ -80,6 +80,7 @@ Another useful keyword for niche applications is the `para:` keyword. It allows 
 
 Example: 
 ```python
+parameters = {
 	...
 	'first_thing':{
 		'first_number': 10
@@ -87,6 +88,6 @@ Example:
 
 	'second_thing':{
 		'second_number':10
-	}
+	},
 	...
 ```
