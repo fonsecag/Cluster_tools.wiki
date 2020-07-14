@@ -29,4 +29,4 @@ This argument allows the script to skip the clustering step and instead use pre-
 
 `-p <para_path>`
 
-This is an optional argument that allows for flexibly changing the parameter file on-the-fly. When omitted, the `/paras/default.py` file will be used. When given, the parameter file given in `<para_path>` will *update* the default parameters (not replace). As such, these optional files only need to contain those parameters that should be different than the default. For more details on the parameter files, read the [parameter files wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Parameter_files)
+This is an optional argument that allows for flexibly changing the parameter file on-the-fly. When omitted, the `/paras/default.py` file will be used. When given, the parameter file given in `<para_path>` will *update* the default parameters (not replace). As such, these optional files only need to contain those parameters that should be different than the default. For more details on the parameter files, read the [parameter files wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Parameter_files).
