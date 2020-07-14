@@ -15,7 +15,7 @@ A basic explanation as well as a list of arguments is available for each command
 python run.py <command> -h
 ```
 
-### Shared arguments
+### Common arguments
 
 Common arguments given to commands include:
 
