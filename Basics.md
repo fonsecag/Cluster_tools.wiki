@@ -25,4 +25,4 @@ This tells the script to load the dataset found on the given path. Currently onl
 
 `-c <clusters_path>` 
 
-This argument allows the script to skip the clustering step and instead use pre-made clusters from a .npy file. The file must be a list of list containing the indices of each cluster. The indices must match those of the given dataset. Common usage includes re-using the clusters made from a previous command, which can be found in storage/<name>/cluster_indices.npy. 
+This argument allows the script to skip the clustering step and instead use pre-made clusters from a .npy file. The file must be a list of list containing the indices of each cluster. The indices must match those of the given dataset. Common usage includes re-using the clusters made from a previous command, which can be found in `/storage/<name>/cluster_indices.npy`. 
