@@ -40,4 +40,8 @@ We then provide our parameter file as an argument when launching the scripts lik
 
 `python run.py <command> -p paras/n_clusters_5.py`
 
-This is equivalent to `-p n_clusters_5.py` or `-p n_clusters_5`. **The file needs to be saved inside the paras/ folder**. 
+Equivalent calls can be made using `-p n_clusters_5.py` or `-p n_clusters_5`. **The file needs to be saved inside the `paras/` folder**. In this wiki you will find an overview of some of the more important parameters found inside of the file. 
+
+## Functions
+
+Most of the parameters are numbers, strings or lists. While those are quite self-explanatory, there is also a way to provide functions to the parameter file. This is done using the `func:` keyword. 
