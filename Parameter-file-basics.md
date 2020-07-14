@@ -44,4 +44,24 @@ Equivalent calls can be made using `-p n_clusters_5.py` or `-p n_clusters_5`. **
 
 ## Functions
 
-Most of the parameters are numbers, strings or lists. While those are quite self-explanatory, there is also a way to provide functions to the parameter file. This is done using the `func:` keyword. 
+Most of the parameters are numbers, strings or lists. While those are quite self-explanatory, there is also a way to provide functions to the parameter file. This is done using the `func:` keyword. For example:
+
+```python
+	'clusters':{
+		...
+		0:{
+			'type':'func:agglomerative_clustering', #string, types: Agglomerative, Kmeans
+			'n_clusters':10,
+			'initial_number':20000,
+
+			'custom': False, ## distance_matrix_func and linkage only active if True
+			'distance_matrix_function':'func:distance_matrix_euclidean',
+			'linkage':'complete',
+
+			'cluster_choice_criterion':'func:smallest_max_distance_euclidean',
+			'var_index':0,
+			},
+		...
+	}
+```
+
