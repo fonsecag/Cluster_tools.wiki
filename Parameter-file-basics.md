@@ -109,4 +109,4 @@ parameters = {
 }
 ```
 
-The syntax should be seen as going from branch to branch, using names separated by commas: `para:branch1,branch2,parameter_name`.
+The syntax should be seen as going from branch to branch, using names separated by commas: `para:branch1,branch2,parameter_name`. This works with any type of parameter, be it number, string, function et cetera. Obviously, creating recursive parameters is ill-advised.
