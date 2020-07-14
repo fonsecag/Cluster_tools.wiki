@@ -71,3 +71,4 @@ def agglomerative_clustering(self, indices, scheme_index):
 	...
 ```
 
+If a different function is desired, change the parameter to `func:my_function_name` and create a new function in an appropriate file. It's important that the arguments the function accepts as well as its outputs match up with the desired application of the function. For most uses, see the wiki page on the corresponding parameters.
