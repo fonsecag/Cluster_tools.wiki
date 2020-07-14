@@ -1,7 +1,10 @@
+### Main Pages
 Home 
 
 Basics
 
-----
+Storage
 
-Modules
+### Modules
+
+Cluster
