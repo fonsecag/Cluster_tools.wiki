@@ -4,4 +4,4 @@
 * [Storage](https://github.com/fonsecag/Cluster_tools/wiki/Storage)
 
 ### Modules
-* Cluster
+* [Cluster](https://github.com/fonsecag/Cluster_tools/wiki/Cluster)
