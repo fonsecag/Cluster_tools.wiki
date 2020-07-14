@@ -56,3 +56,18 @@ Most of the parameters are numbers, strings or lists. While those are quite self
 	}
 ```
 
+In this case, we are indicating that the 'type' of the 0th index clustering scheme should be a function named 'agglomerative_clustering'. When encountering this, our program will automatically find a function of that name in any relevant file (e.g. inside the folder `funcs/`) and use it at the specified place. And indeed, if we go to `funcs/cluster.py` we can find this specified function:
+
+```python
+def agglomerative_clustering(self, indices, scheme_index):
+
+	print_ongoing_process("Preparing agglomerative clustering")
+
+	data, N,ind_cluster, cluster_data=None, None, [], []
+
+	##get n_clusters
+	n_clusters_para = self.call_para('clusters', scheme_index, 'n_clusters')
+	n_clusters = n_clusters_para
+	...
+```
+
