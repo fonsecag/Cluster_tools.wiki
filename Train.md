@@ -1,4 +1,4 @@
-The training module builds an improved ('error-flattened') model based on the given parameters. This module includes the [cluster module](https://github.com/fonsecag/Cluster_tools/wiki/Cluster) and [cluster error module](https://github.com/fonsecag/Cluster_tools/wiki/Cluster_error) but pre-made clusters can be given using the `-c` argument. The save file will contain all files listed in the [storage wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Storage) plus the following:
+The training module builds an improved ('error-flattened') model based on the given parameters. This module includes the [cluster module](https://github.com/fonsecag/Cluster_tools/wiki/Cluster) and [cluster error module](https://github.com/fonsecag/Cluster_tools/wiki/Cluster-error) but pre-made clusters can be given using the `-c` argument. The save file will contain all files listed in the [storage wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Storage) plus the following:
 
 * `model.npz` 
 
