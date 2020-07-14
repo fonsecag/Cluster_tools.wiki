@@ -10,3 +10,6 @@
 * [Cluster error](https://github.com/fonsecag/Cluster_tools/wiki/Cluster-error)
 * [Plot error](https://github.com/fonsecag/Cluster_tools/wiki/Plot-error)
 * [xyz](https://github.com/fonsecag/Cluster_tools/wiki/xyz)
+
+### Parameter file
+* [Basics](https://github.com/fonsecag/Cluster_tools/wiki/Parameter-file-basics)
