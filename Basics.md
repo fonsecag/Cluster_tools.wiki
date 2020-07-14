@@ -26,3 +26,7 @@ This tells the script to load the dataset found on the given path. Currently onl
 `-c <clusters_path>` 
 
 This argument allows the script to skip the clustering step and instead use pre-made clusters from a .npy file. The file must be a list of list containing the indices of each cluster. The indices must match those of the given dataset. Common usage includes re-using the clusters made from a previous command, which can be found in `/storage/<name>/cluster_indices.npy`. 
+
+`-p <para_path>`
+
+This is an optional argument that allows for flexibly changing the parameter file on-the-fly. When omitted, the `/paras/default.py` file will be used. When given, the parameter file given in `<para_path>` will *update* the default parameters (not replace). As such, these optional files only need to contain those parameters that one wishes to change compared to the default parameter file. 
