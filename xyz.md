@@ -1,6 +1,6 @@
 The xyz module writes .xyz files (for visualisation) corresponding every cluster of a givendataset. This module includes the [cluster module](https://github.com/fonsecag/Cluster_tools/wiki/Cluster) but pre-made clusters can be given using the `-c` argument. The save file will contain all files listed in the [storage wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Storage) plus the following:
 
-* `cluster_xyz` 
+* `cluster_xyz/` 
 
 This folder contains labelled and ordered .xyz files, each corresponding to one cluster. The indexing and ordering is the same as that given in the cluster_indices.npy file (see [storage wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Storage))
 
