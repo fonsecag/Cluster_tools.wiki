@@ -1,0 +1,43 @@
+Cluster_tools was created with flexibility in mind to allow experimenting with custom changes while keeping a consistent framework. While this allows for a lot of tuning and customising, this also brings with it a system that can be cumbersome and over-engineered at the start. Hopefully, this page helps users who feel the need to tinker with the program to make the desired changes without too much hassle.
+
+When running a command using the run file `python run.py <command>` one of the most important parameters is the option to specify the desired parameter file using `-p <para_file>`. **When no parameter file is specified**, `paras/default.py` is used. This file contains all default parameters for every single command of the program, and should only be altered with care. One can instead **specify a parameter file** which will *update* the default parameters with those given in the new file. 
+
+Example: we want to change the number of clusters created by our first clustering scheme. In the default.py file, we find:
+```python
+	...
+	'clusters':{
+		'save_npy' : True,
+		'init_scheme':[0, 1],
+		#indices below define the clustering scheme
+		0:{
+			'type':'func:agglomerative_clustering', #string, types: Agglomerative, Kmeans
+			'n_clusters':10,
+			'initial_number':20000,
+
+			'custom': False, ## distance_matrix_func and linkage only active if True
+			'distance_matrix_function':'func:distance_matrix_euclidean',
+			'linkage':'complete',
+
+			'cluster_choice_criterion':'func:smallest_max_distance_euclidean',
+			'var_index':0,
+			},
+		...
+	} ...
+```
+
+The only parameter we are interested in changing is `n_clusters`. As such, we can create a new parameter file `n_clusters_5.py` which contains:
+```python
+parameters = {
+	'clusters':{
+		0: {
+			'n_clusters':5
+		}
+	}
+}
+```
+
+We then provide our parameter file as an argument when launching the scripts like so: 
+
+`python run.py <command> -p paras/n_clusters_5.py`
+
+This is equivalent to `-p n_clusters_5.py` or `-p n_clusters_5`. **The file needs to be saved inside the paras/ folder**. 
