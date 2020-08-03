@@ -13,4 +13,4 @@
 
 ### Parameter file
 * [Basics](https://github.com/fonsecag/Cluster_tools/wiki/Parameter-file-basics)
-* [load_dataset](https://github.com/fonsecag/Cluster_tools/wiki/Parameter-load_dataset)
+* [load_dataset](https://github.com/fonsecag/Cluster_tools/wiki/Parameters-load_dataset)
