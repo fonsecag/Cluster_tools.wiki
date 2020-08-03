@@ -49,22 +49,22 @@ This parameter (int) determines what the main variables are by which to perform 
 
 While KMeans clustering is fully operational with only the generic parameters above, agglomerative clustering requires a few more.
 
-#### `initial_number` 
+####  `initial_number` 
 
 This parameter (int) determines the number of points to use for the initial agglomerative clustering scheme. Often, a subset of the entire dataset needs to be used as agglomerative clustering is very memory-intensive and often scales out of control for large datasets. All remaining points past the `initial_number` will be added to corresponding clusters in post using a choice function defined below.
 
-#### `cluster_choice_criterion`
+####  `cluster_choice_criterion`
 
 This function handles the adding of non-clustered points to the created clusters using a custom criterion. 
 
-#### `custom` 
+####  `custom` 
 
 This boolean determines if default sklearn parameters should be used (ward linkage with euclidean distance) or not. If `False`, the `distance_matrix_function` and `linkage` parameters are ignored.
 
-#### `distance_matrix_function`
+####  `distance_matrix_function`
 
 This function calculates the distance matrix function for given samples, ready to be passed to the agglomerative clustering algorithm. An example would be the euclidean distance matrix.
 
-#### `linkage`
+####  `linkage`
 
 Determines the linkage of the algorithm, as passed to sklearn's [AgglomerativeClustering](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html). 
