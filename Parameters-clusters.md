@@ -67,4 +67,4 @@ This function calculates the distance matrix function for given samples, ready t
 
 #### `linkage`
 
-Determines the linkage of the algorithm, as passed to sklearn's [AgglomerativeClustering]{https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html}. 
+Determines the linkage of the algorithm, as passed to sklearn's [AgglomerativeClustering](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html). 
