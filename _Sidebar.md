@@ -15,3 +15,4 @@
 * [Basics](https://github.com/fonsecag/Cluster_tools/wiki/Parameter-file-basics)
 * [load_dataset](https://github.com/fonsecag/Cluster_tools/wiki/Parameters-load_dataset)
 * [clusters](https://github.com/fonsecag/Cluster_tools/wiki/Parameters-clusters)
+* [storage](https://github.com/fonsecag/Cluster_tools/wiki/Parameters-storage)
