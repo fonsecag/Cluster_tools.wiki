@@ -24,7 +24,7 @@ Explained in the [basics wiki page](https://github.com/fonsecag/Cluster_tools/wi
 
 The number of iterations that should be performed. At each iteration, `<step_size>` training points are picked and added to the model.
 
-* `-s <stel_size>`
+* `-s <step_size>`
 
 The step size of the iteration. At each iteration, `<step_size>` training points are picked and added to the model.
 
