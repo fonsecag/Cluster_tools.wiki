@@ -1,0 +1,3 @@
+Loading a dataset is necessary for any command using the -d argument. The way the dataset is loaded is defined in the `run.py` file, specifically the `load_dataset` method of the `MainHandler` class. Datasets are currently loaded explicitly rather than using an external function (subject to change). All parameters inside the `load_dataset` parameter group act on the dataset post-loading: e.g. extracting energies, positions etc. 
+
+* `post_processing`
