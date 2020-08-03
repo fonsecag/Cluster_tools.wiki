@@ -2,7 +2,7 @@ The `storage` parameter group is a collection of minor parameters determining ho
 
 ####  `storage_dir` 
 
-This determines the directory in which to save the output of every commoand. By default this is `saves`. 
+This determines the directory in which to save the output of every command. By default this is `saves`. 
 
 ####  `save_para_user` / `save_para_default`
 
