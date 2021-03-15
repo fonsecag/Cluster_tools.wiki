@@ -3,3 +3,4 @@ This repository consists of a collection of scripts combining unsupervised with 
 In order to run many of the scripts here, the following python packages are needed (all available using pip):
 `numpy`, `joblib`, `sklearn`, `sgdml`, `matplotlib` and `scipy`
 
+**Note**: This wiki is still in progress, and the project is still in active development. As such, documentation could sometimes be missing or outdated. 
