@@ -1,4 +1,4 @@
-The xyz module writes .xyz files (for visualisation) corresponding every cluster of a givendataset. This module includes the [cluster module](https://github.com/fonsecag/Cluster_tools/wiki/Cluster) but pre-made clusters can be given using the `-c` argument. The save file will contain all files listed in the [storage wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Storage) plus the following:
+The xyz module writes .xyz files (for visualisation) corresponding every cluster of a given dataset. This module includes the [cluster module](https://github.com/fonsecag/Cluster_tools/wiki/Cluster) but pre-made clusters can be given using the `-c` argument. The save file will contain all files listed in the [storage wiki page](https://github.com/fonsecag/Cluster_tools/wiki/Storage) plus the following:
 
 * `cluster_xyz/` 
 
